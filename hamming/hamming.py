@@ -1,4 +1,3 @@
-
 opcoes = int(input('Olá!\n\t Aperte 1 para gerar um código de Hamming\n\t Aperte 2 para encontrar o erro no código de Hamming\n\t Digite sua escolha: \n'))
 
 if(opcoes == 1):  
@@ -42,7 +41,7 @@ if(opcoes == 1):
 
     e.reverse()
     print('Seu código de Hamming gerado: ', end = "")
-    print(int(''.join(map(str, e))))
+    print(''.join(map(str, e)))
 
 elif(opcoes == 2): 
     print('Digite o código de Hamming que foi gerado: ')
@@ -83,7 +82,7 @@ elif(opcoes == 2):
     if((error) == 0):
         print('Sucesso! Sem erro!')
 
-    elif((error) >= len(e_copy)):
+    elif((error) > len(e_copy)):
         print('Erro não foi detectado')
 
     else:
