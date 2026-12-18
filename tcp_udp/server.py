@@ -1,7 +1,10 @@
 import socket
 
+HOST = "127.0.0.1"
+PORTA = 50007
+
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-server.bind(("192.168.0.1", 80))
+server.bind((HOST, PORTA))
 server.listen()
 
 print("Esperando conexão")
@@ -12,5 +15,9 @@ print("Você está conectado", endereco)
 
 while True:
     servidor = conexao.recv(2048)
-    if servidor:        
-        conexao.sendall(servidor)
+    if not servidor:
+        break
+    conexao.sendall(servidor)
+
+conexao.close()
+server.close()
