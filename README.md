@@ -96,7 +96,7 @@ python3 tcp_udp/udp_cliente.py  # terminal 2
 
 ## Autor
 
-**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaro666/)
+**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaroo/)
 
 ## Licença
 
